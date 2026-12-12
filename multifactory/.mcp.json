@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "multifactory": {
+      "type": "http",
+      "url": "https://multifactory.dev/mcp"
+    }
+  }
+}

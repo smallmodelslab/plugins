@@ -1,0 +1,24 @@
+{
+  "name": "multifactory",
+  "version": "0.1.0",
+  "description": "Start and direct the coding agents on your computers, and put work up for review, on your Multifactory board.",
+  "author": { "name": "Multifactory", "url": "https://multifactory.dev" },
+  "homepage": "https://multifactory.dev",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Multifactory",
+    "shortDescription": "Your coding agents, on every computer",
+    "longDescription": "Multifactory is a board for the coding agents running in T3 Code on your computers. This plugin signs in to your board and lets the agent start agents on any of your computers, organize projects as groups with notes, files, a whiteboard and messages, manage every thread with each computer's T3 tools, and put videos, images and copy up for you to review.",
+    "developerName": "Multifactory",
+    "category": "Productivity",
+    "capabilities": ["Read", "Write"],
+    "websiteURL": "https://multifactory.dev",
+    "privacyPolicyURL": "https://multifactory.dev/privacy",
+    "defaultPrompt": [
+      "Start an agent on my laptop to fix the failing tests",
+      "What are my agents working on right now?"
+    ],
+    "composerIcon": "./assets/multifactory.svg",
+    "logo": "./assets/multifactory.svg"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "name": "multifactory",
+  "version": "0.1.0",
+  "description": "Start and direct the coding agents on your computers, and put work up for review, on your Multifactory board.",
+  "author": {
+    "name": "Multifactory",
+    "url": "https://multifactory.dev"
+  },
+  "homepage": "https://multifactory.dev",
+  "icon": "./assets/icon.png",
+  "privacyPolicyUrl": "https://multifactory.dev/privacy"
+}
