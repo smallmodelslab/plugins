@@ -14,6 +14,12 @@
       "category": "productivity"
     },
     {
+      "name": "multifactory",
+      "source": "./multifactory",
+      "description": "Start and direct the coding agents on your computers, and put work up for review, on your Multifactory board.",
+      "category": "productivity"
+    },
+    {
       "name": "neokki",
       "source": "./neokki",
       "description": "Write, check and study your Neokki flashcard decks from a JavaScript REPL.",
