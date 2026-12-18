@@ -1,0 +1,12 @@
+{
+  "name": "turbotex",
+  "version": "0.1.0",
+  "description": "Read, edit and compile your LaTeX projects on turbotex.app, or compile a self-contained .tex document to a PDF.",
+  "author": {
+    "name": "Turbotex",
+    "url": "https://turbotex.app"
+  },
+  "homepage": "https://turbotex.app/agents",
+  "icon": "./assets/icon.png",
+  "privacyPolicyUrl": "https://turbotex.app/privacy"
+}
