@@ -36,6 +36,12 @@
       "source": "./processcontrol",
       "description": "Set a repository up for ProcessControl and write pull request descriptions as claims it can test.",
       "category": "productivity"
+    },
+    {
+      "name": "turbotex",
+      "source": "./turbotex",
+      "description": "Read, edit and compile your LaTeX projects on turbotex.app, or compile any .tex document to a PDF.",
+      "category": "productivity"
     }
   ]
 }

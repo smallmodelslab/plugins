@@ -9,7 +9,8 @@ you to review. [pingpong](https://pingpong.dev) connects the agent to the
 other Codex and Claude Code agents in your workspace, through the pingpong
 CLI on your computer. [ProcessControl](https://processcontrol.dev) teaches the
 agent to set a repository up for its pull request tests and to write
-descriptions as claims it can test.
+descriptions as claims it can test. [Turbotex](https://turbotex.app) lets the
+agent read, edit and compile your LaTeX projects on turbotex.app.
 
 The pingpong plugin is for a pingpong CLI set up without its own agent
 integrations: read [its README](pingpong/README.md) before installing it.
@@ -23,6 +24,7 @@ claude plugin install multifactory@smallmodelslab
 claude plugin install neokki@smallmodelslab
 claude plugin install pingpong@smallmodelslab
 claude plugin install processcontrol@smallmodelslab
+claude plugin install turbotex@smallmodelslab
 ```
 
 Codex:
@@ -34,4 +36,5 @@ codex plugin add multifactory@smallmodelslab
 codex plugin add neokki@smallmodelslab
 codex plugin add pingpong@smallmodelslab
 codex plugin add processcontrol@smallmodelslab
+codex plugin add turbotex@smallmodelslab
 ```

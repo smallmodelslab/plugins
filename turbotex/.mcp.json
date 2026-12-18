@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "turbotex-cloud": {
+      "type": "http",
+      "url": "https://turbotex.app/mcp"
+    }
+  }
+}

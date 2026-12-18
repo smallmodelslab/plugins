@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title desc">
+  <rect width="128" height="128" rx="26" fill="#fff" /><title id="title">Turbotex refined document logo</title>
+  <desc id="desc">Two overlapping pages drawn with gently imperfect black strokes and a folded corner.</desc>
+  <g transform="translate(64 64) scale(0.18) translate(-499 -524)"><g fill="none" stroke="#111110" stroke-width="30" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M354 284 C333 285 317 281 299 284 C273 287 260 309 261 350 L267 768 C267 803 297 821 350 821 L631 819 C654 818 660 805 653 746" />
+    <path d="M605 229 C529 230 455 228 382 228 C364 228 356 235 356 253 L354 474 C354 553 360 630 356 707 C355 727 357 736 375 739 C431 748 490 741 548 742 C610 740 665 746 721 732 C733 730 734 724 734 711 L737 414 C737 386 733 366 724 347 L705 300 C685 262 647 234 605 229 Z" />
+    <path d="M606 235 C610 275 609 313 612 350 C612 361 617 364 630 362 L725 357" />
+    <path d="M438 333 Q520 333 606 331" />
+    <path d="M500 405 Q531 405 562 407" />
+    <path d="M426 480 Q542 477 660 478" />
+    <path d="M425 558 Q542 556 661 557" />
+    <path d="M427 642 Q545 641 670 638" />
+  </g>
+</g></svg>
