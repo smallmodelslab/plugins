@@ -1,14 +1,14 @@
 {
   "name": "turbotex",
   "version": "0.1.0",
-  "description": "Read, edit and compile your LaTeX projects on turbotex.app, or compile any .tex document to a PDF.",
+  "description": "Read, edit and compile your LaTeX projects on turbotex.app, or compile a self-contained .tex document to a PDF.",
   "author": { "name": "Turbotex", "url": "https://turbotex.app" },
   "homepage": "https://turbotex.app/agents",
   "mcpServers": "./.mcp.json",
   "interface": {
     "displayName": "Turbotex",
     "shortDescription": "Your LaTeX projects, compiled in the cloud",
-    "longDescription": "Turbotex is a LaTeX editor. This plugin signs in to your turbotex.app account and lets the agent read, write, edit, search, move and compile the files of your hosted projects, with edits landing at once for everyone who has the file open. It can also compile any .tex document to a PDF or JPEG pages. Deleting only asks, and you choose Delete on turbotex.app.",
+    "longDescription": "Turbotex is a LaTeX editor. This plugin signs in to your turbotex.app account and lets the agent read, write, edit, search, move and compile the files of your hosted projects, with edits landing at once for everyone who has the file open. It can also compile a self-contained .tex document to a PDF or JPEG pages. Deleting only asks, and you choose Delete on turbotex.app.",
     "developerName": "Turbotex",
     "category": "Productivity",
     "capabilities": ["Read", "Write"],
